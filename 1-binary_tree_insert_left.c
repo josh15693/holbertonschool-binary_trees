@@ -40,5 +40,5 @@ binary_tree_t *binary_tree_insert_left(binary_tree_t *parent, int value)
 	new_node->n = value;
 	new_node->parent = parent;
 
-	return (new_node);	
+	return (new_node);
 }
