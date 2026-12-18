@@ -14,7 +14,6 @@ int binary_tree_is_full(const binary_tree_t *tree)
 	is_left_full = 0;
 	is_right_full = 0;
 
-
 	if (tree == NULL)
 		return (0);
 
@@ -23,6 +22,9 @@ int binary_tree_is_full(const binary_tree_t *tree)
 
 	if (tree->left == NULL || tree->right == NULL)
 		return (0);
+
+	is_left_full = binary_tree_is_full(tree->left);
+	is_right_full = binary_tree_is_full(tree->right);
 
 	return (is_left_full && is_right_full);
 }
